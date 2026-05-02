@@ -1,0 +1,63 @@
+New rules could make data centers grid assets
+By JASON PLAUTZ  04/02/2026 06:06 PM EDT
+The Douglas County Google Data Center complex is visible in Lithia Springs, Georgia. 
+
+Rising electricity prices are prompting more states to threaten moratoriums on new data centers.
+
+But utilities, tech companies and grid operators say there’s an easier solution: turn down the power.
+
+Demand response measures are popping up in utility contracts, state legislation, business deals and even public statements from the biggest U.S. tech companies. Google, for example, recently announced that it has agreed to turn down power use at its data centers across the South and Midwest when the grid is stressed, building in 1 gigawatt of demand response.
+
+But actionable agreements are still few and far between. And with as many as 50 gigawatts of data centers expected to come online by 2030, policymakers are figuring out how to turn what they consider a good idea into a de facto part of data center operations.
+
+“The price signals clearly are not enough to drive the investments on demand-side responses,” said Federal Energy Regulatory Commissioner Judy Chang, while speaking on a panel last week at the CERAWeek by S&P Global conference.
+
+Data centers “really don’t want to be disturbed, unless there’s something in it for them,” Varun Sivaram, a climate official under former President Joe Biden, told me.
+
+Sivaram is the CEO of Emerald AI, which produces software that can help manage data center workloads in response to grid pressures. The company this week announced a $25 million funding round backed by power giants like GE Vernova, Siemens and chipmaker Nvidia, a signal of the industry’s enthusiasm for demand response.
+
+But Sivaram said policymakers need to get on board.
+
+“Governors and regulators need to understand that if they want data centers to come to their states, they should offer a fast track for these good citizen data centers,” Sivaram said. “Come here because you’ll utilize my existing grid, keep things stable, and you’ll lower rates for everyone.”
+
+Where there’s action
+
+Lawmakers in Texas — which has a booming data center market — included demand response requirements in a sweeping bill passed last year; the state’s grid operator is now working on language that would allow flexible loads to plug into the grid faster.
+
+A California bill that would require demand response in data center contracts is set for a hearing this month, and similar legislative language has been proposed in states like Maryland and Colorado. Pennsylvania regulators have also released a model tariff that utilities could implement, which offers better rate options for customers that decrease their power use during peak demand.
+
+For now, demand response has mostly been implemented through direct agreements between data centers and utilities. The nonprofit Smart Electric Power Alliance says 36 states have approved or proposed 77 specialty electricity agreements with large-load customers — 17 of which contain demand response.
+
+Many of them involve a voluntary agreement to interrupt service or “outline criteria for customers who can curtail load at the utility’s request in exchange for credits or other financial benefits,” said Ann Collier, SEPA’s director of grid strategy.
+
+The data center boom is changing grid conditions quickly — and companies want to go even faster. That means demand response — which could be implemented without changing market rules — offers a beneficial trade-off, said Martin Ross, a senior research economist at Duke University.
+
+“The biggest driver at the moment is the speed at which companies want to get up and running,” said Ross. “That provides an opportunity to include flexibility in negotiations in a way that benefits everyone.”
+
+
+Power Centers
+Photo collage illustration of cargo ships and map of the Strait of Hormuz
+Illustration by Claudine Hellmuth/POLITICO (source images via iStock and Getty)
+
+Oil prices spike after Trump speech
+Crude prices are soaring after President Donald Trump promised in his prime-time address last night to escalate military action against Iran, write Ben Lefebvre, Zack Colman and James Bikales.
+
+The message Trump delivered was essentially the worst of both worlds for the oil industry, indicating that hostilities would continue and that the U.S. was handing off he responsibility of protecting the Strait of Hormuz to other countries. The strait, which Iran has effectively closed, is a major conduit for the flow of oil, gas, fertilizer and other commodities.
+
+U.S. crude oil prices jumped about $5 while Trump was speaking to reach $103 a barrel. It increased to $111 today.
+
+“The countries of the world that do receive oil through the Hormuz Strait must take care of that passage,” Trump said. “They must cherish it. They must grab it and cherish it. They can do it easily.”
+
+EPA to DOJ?
+Trump is eyeing Lee Zeldin, the head of the Environmental Protection Agency, for attorney general, write Alex Guillén, Jean Chemnick and Kevin Bogardus.
+
+The president fired Attorney General Pam Bondi today. Bondi’s ouster may have opened up an opportunity for Zeldin, a former Republican member of Congress who unsuccessfully ran for governor of New York in 2022.
+
+“I think this is a position he would prefer over EPA, given his background,” said a former Zeldin congressional aide, granted anonymity to speak freely. “Enforcement of [the law] has always been a focal point.”
+
+The solar solution
+Pakistan’s use of solar power has shielded the country from the Iranian energy crisis, but it could be hard for other Asian countries to replicate that success, writes Sara Schonhardt.
+
+Clean energy advocates tout Pakistan as an example for nations looking to protect themselves from fossil fuel price spikes. But analysts say regulatory barriers, the presence of alternative fuels like coal, and the length of the crisis will determine how quickly other nations can scale up solar.
+
+“It is unlikely that countries will follow Pakistan uniformly,” Nabiya Imran, an energy analyst at Islamabad-based Renewables First, wrote in an email. “Only systems with the same pressure points and supply chain conditions are likely to do so.”
